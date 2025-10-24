@@ -1,0 +1,1 @@
+{"root":["./src/env.d.ts","./src/main.ts","./src/stores/accountstore.ts","./src/types/account.ts","./src/app.vue","./src/components/accountform.vue","./src/components/accountrecord.vue"],"version":"5.6.3"}
